@@ -1,0 +1,207 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buzz da Copa do Mundo 2026 — 13/06 (dia de estreia da Seleção)</title>
+<style>
+  :root{--paper:#FBF7F3;--ink:#22191A;--mut:#7C6F69;--line:#E7DDD5;--accent:#1F6F78;--card:#FFFFFF;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  nav{position:sticky;top:0;z-index:10;background:rgba(251,247,243,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);display:flex;gap:2px;flex-wrap:wrap;
+    padding:10px clamp(16px,4vw,48px)}
+  nav a{color:var(--mut);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.01em;
+    padding:7px 12px;border-radius:999px;white-space:nowrap}
+  nav a:hover{color:var(--accent);background:#fff}
+  .wrap{max-width:920px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 80px}
+  header.hero{padding:52px 0 26px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:.3em 0 .15em;letter-spacing:-.02em}
+  .period{color:var(--mut);font-size:15px}
+  .badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.04em;
+    border-radius:999px;padding:4px 11px;margin-top:14px}
+  .badge.censo{color:#1F6F78;background:#DDEFF0;border:1.5px solid #1F6F78}
+  .badge.amostra{color:#8A5A00;background:#F7E9CC;border:1.5px solid #8A5A00}
+  .metodo{color:var(--mut);font-size:13.5px;margin:10px 0 0;max-width:64ch}
+  .transp{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+  .stat b{display:block;font-size:22px;letter-spacing:-.01em}
+  .stat span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+  section.card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:28px clamp(20px,3vw,34px);margin-top:26px}
+  .seclabel{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+    border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:8px}
+  h2{font-size:21px;margin:0;letter-spacing:-.01em}
+  .den{font-size:12px;color:var(--mut)}
+  .intro{color:var(--mut);font-size:15px;margin:14px 0 4px}
+  .empty{color:var(--mut);font-size:15px;font-style:italic;margin:14px 0 2px;max-width:64ch}
+  #overview p.lead{font-size:18px;line-height:1.6;margin:14px 0 0}
+  .chart{margin:16px 0 6px}
+  .bigsent{margin:16px 0 6px;max-width:520px}
+  .rank{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+  .rank:last-child{border-bottom:0}
+  .rnum{font-size:26px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;
+    min-width:42px;line-height:1}
+  .rbody{flex:1;min-width:0}
+  .rhead{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .rhead h3{margin:0;font-size:17px}
+  .pct{font-weight:800;font-variant-numeric:tabular-nums}
+  .pbar{height:7px;background:#E7EEEF;border-radius:99px;overflow:hidden;margin:8px 0 12px}
+  .pbar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#5FB0B7)}
+  .sent{margin:6px 0}
+  .sentbar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:#eee}
+  .sentbar span{display:block;height:100%}
+  .sentleg{font-size:11px;color:var(--mut);margin-top:5px}
+  .sentleg i{display:inline-block;width:9px;height:9px;border-radius:2px;vertical-align:middle;margin-right:3px}
+  .desc{font-size:14.5px;color:#3d3431;margin:10px 0 0}
+  .risk{border-left:4px solid var(--rfg);background:var(--rbg);border-radius:10px;
+    padding:16px 18px;margin-top:14px}
+  .rtop{display:flex;align-items:center;gap:10px}
+  .rtop h3{margin:0;font-size:16px}
+  .sev{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--rfg);border:1.5px solid var(--rfg);border-radius:999px;padding:2px 9px}
+  .plan{font-size:14px;margin-top:8px}
+  .recs{margin:8px 0 0;padding-left:22px}
+  .recs li{margin:10px 0;font-size:15px}
+  svg rect{transition:opacity .15s} svg rect:hover{opacity:1}
+  footer{text-align:center;color:var(--mut);font-size:12px;padding:40px 0 0}
+  @media(max-width:520px){.rank{gap:12px}.rnum{font-size:20px;min-width:30px}}
+  html{scroll-behavior:smooth}
+</style></head><body>
+<nav><a href="#overview">Visão geral</a><a href="#volume">Volume</a><a href="#sentimento">Sentimento</a><a href="#categorias">Temas</a><a href="#lojas">Onde se assistiu</a><a href="#marcas">Marcas &amp; patrocínio</a><a href="#riscos">Riscos &amp; Crises</a><a href="#recs">Recomendações</a></nav>
+<div class="wrap">
+  <header class="hero" id="overview">
+    <div class="eyebrow">Buzzmonitor · Social Listening</div>
+    <h1>Buzz da Copa do Mundo 2026 — 13/06 (dia de estreia da Seleção)</h1>
+    <div class="period">13/06/2026 (sábado) · pico da semana · monitoramento &quot;Copa do Mundo 2026 - Brasil&quot;</div>
+    <div><span class="badge amostra">AMOSTRA · análise integral inviável</span></div>
+    <p class="metodo">O volume do dia é REAL: 61.403 menções, com a curva por faixa de 3h somando o total exato de cada bloco. Sentimento, temas e canais saem de uma amostra grande e distribuída ao longo do dia — ~24,2 mil posts processados pela conta nos 8 blocos e ~6,0 mil orgânicos lidos após remover promoção/venda (859) e duplicados (482), cerca de 40% do dia, espalhados de 00h a 24h (não só a noite). Há sobreposição entre temas. Sentimento reflete a voz orgânica; a leitura textual concentra-se no X, onde mora o debate, embora o Instagram some o maior volume.</p>
+    <div class="transp">
+      <div class="stat"><b>61,403</b><span>menções coletadas</span></div>
+      <div class="stat"><b>5,988</b><span>posts analisados</span></div>
+      <div class="stat"><b>859</b><span>promo/venda removidos</span></div>
+      <div class="stat"><b>482</b><span>duplicados removidos</span></div>
+    </div>
+    <p class="lead">13/06 foi o dia mais quente da semana: 61,4 mil menções, dia da estreia da Seleção (Brasil 1×1 Marrocos) e da virada de chave da Copa nas redes. A curva sobe ao longo do dia e estoura no bloco da noite (18–21h, 14,1 mil menções), em torno do jogo. O clima é claramente positivo (53% pos, 30% neu, 16% neg), puxado pela torcida e pela cultura pop — o show de abertura com Anitta, LISA e Rema (&#x27;GOALS&#x27;) circulou bastante. Mas o assunto que mais divide segue sendo a guerra das transmissões: Globo é a mais citada e a de pior saldo (54% negativo), a CazéTV racha opiniões (recorde e cobertura ampla x delay) e o SBT, com Galvão e o #TorcidaSBT, fica no meio. O Instagram concentra ~72% do volume (torcida e reels); o X é onde o debate acontece.</p>
+  </header>
+  <section class="card" id="volume"><div class="seclabel"><h2>Volume no tempo</h2><span class="den">menções por faixa de 3h (total real do bloco)</span></div><p class="intro">Menções por faixa de 3h ao longo do dia 13/06 (total real de cada bloco).</p><div class="chart"><svg viewBox="0 0 880 200" width="100%" role="img" aria-label="Volume por data"><rect x="26.0" y="114.6" width="101.5" height="59.4" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="129.5" y="159.0" width="101.5" height="15.0" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="233.0" y="129.7" width="101.5" height="44.3" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="336.5" y="97.0" width="101.5" height="77.0" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="440.0" y="78.9" width="101.5" height="95.1" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="543.5" y="76.5" width="101.5" height="97.5" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="647.0" y="26.0" width="101.5" height="148.0" rx="2" fill="var(--accent)" opacity="0.85"></rect><rect x="750.5" y="68.0" width="101.5" height="106.0" rx="2" fill="var(--accent)" opacity="0.85"></rect><text x="77.8" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">00–03</text><text x="181.2" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">03–06</text><text x="284.8" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">06–09</text><text x="388.2" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">09–12</text><text x="491.8" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">12–15</text><text x="595.2" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">15–18</text><text x="698.8" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">18–21</text><text x="802.2" y="194" font-size="10" fill="var(--mut)" text-anchor="middle">21–24</text></svg></div><p class="desc">Madrugada fraca (03–06h, só 1,4 mil), aquecimento durante a manhã e tarde, e disparada à noite: o bloco 18–21h sozinho concentra 14,1 mil menções (23% do dia), seguido de 21–24h (10,1 mil) — a janela do jogo Brasil 1×1 Marrocos e do pré-jogo de horas na CazéTV. Os blocos da tarde (12–18h) já vinham fortes (~9 mil cada), embalados pelo pré-jogo e pelo show de abertura.</p></section>
+  <section class="card" id="sentimento"><div class="seclabel"><h2>Sentimento</h2><span class="den">distribuição sobre o total analisado</span></div><p class="intro">Distribuição sobre os posts orgânicos do dia (promoção removida).</p><div class="bigsent"><div class="sent"><div class="sentbar"><span style="width:53.5%;background:#3F8F5B"></span><span style="width:30.3%;background:#9A8C82"></span><span style="width:16.2%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>53% pos &nbsp;<i style="background:#9A8C82"></i>30% neu &nbsp;<i style="background:#C0392B"></i>16% neg</div></div></div><p class="desc">O positivo vem da torcida pelo hexa, do clima de estreia e da cultura pop (show de abertura, memes, reels) — o tema &#x27;torcida e cultura&#x27; beira 75% de positividade. O negativo se concentra de novo na transmissão: a Globo acumula críticas (negatividade no ar, episódio da repórter nos EUA, &#x27;só passa o jogo no fim de semana&#x27;) e a CazéTV apanha pelo delay. O empate da Seleção gera alguma frustração pontual, mas não derruba o saldo do dia.</p></section>
+  <section class="card" id="categorias">
+      <div class="seclabel"><h2>Temas da conversa — 13/06</h2><span class="den">% dos posts orgânicos que tocam o tema (há sobreposição)</span></div>
+      <p class="intro">No dia de estreia, torcida/cultura e a briga das transmissões dominam — com humores opostos: a torcida é quase toda positiva, a transmissão é o único tema com saldo negativo.</p>
+        <article class="rank">
+          <div class="rnum">01</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Torcida, clima e cultura pop</h3><span class="pct">26.3%</span></div>
+            <div class="pbar"><span style="width:26.3%"></span></div><div class="sent"><div class="sentbar"><span style="width:75.0%;background:#3F8F5B"></span><span style="width:20.0%;background:#9A8C82"></span><span style="width:5.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>75% pos &nbsp;<i style="background:#9A8C82"></i>20% neu &nbsp;<i style="background:#C0392B"></i>5% neg</div></div>
+            <p class="desc">O lado mais positivo do dia: torcida pelo hexa, ansiedade pré-jogo, memes e o show de abertura com Anitta, LISA e Rema (&#x27;GOALS&#x27;). Forte no Instagram (reels e hashtags), é o que sustenta o bom humor geral.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">02</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Guerra das transmissões e narração</h3><span class="pct">23.6%</span></div>
+            <div class="pbar"><span style="width:23.6%"></span></div><div class="sent"><div class="sentbar"><span style="width:29.0%;background:#3F8F5B"></span><span style="width:26.0%;background:#9A8C82"></span><span style="width:45.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>29% pos &nbsp;<i style="background:#9A8C82"></i>26% neu &nbsp;<i style="background:#C0392B"></i>45% neg</div></div>
+            <p class="desc">Núcleo do debate no X: Globo acusada de &#x27;negatividade&#x27; e militância na cobertura dos EUA (e o episódio da repórter que denunciou o tratamento a estrangeiros), CazéTV defendida por ter &#x27;todos os jogos&#x27; mas criticada pelo delay, e SBT entre nostalgia (Galvão) e a limitação de só passar o Brasil. Único tema com saldo negativo.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">03</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Estreia Brasil 1×1 Marrocos</h3><span class="pct">13.5%</span></div>
+            <div class="pbar"><span style="width:13.5%"></span></div><div class="sent"><div class="sentbar"><span style="width:63.0%;background:#3F8F5B"></span><span style="width:22.0%;background:#9A8C82"></span><span style="width:15.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>63% pos &nbsp;<i style="background:#9A8C82"></i>22% neu &nbsp;<i style="background:#C0392B"></i>15% neg</div></div>
+            <p class="desc">O jogo em si: expectativa pelo apito às 19h, reações ao empate e ao desempenho. Apesar do resultado abaixo do esperado, o tom é positivo — clima de estreia e de torcida pesa mais que a frustração com o 1×1.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">04</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Seleção e jogadores (Endrick, Neymar, Vini, Ancelotti)</h3><span class="pct">8.7%</span></div>
+            <div class="pbar"><span style="width:8.7%"></span></div><div class="sent"><div class="sentbar"><span style="width:51.0%;background:#3F8F5B"></span><span style="width:32.0%;background:#9A8C82"></span><span style="width:17.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>51% pos &nbsp;<i style="background:#9A8C82"></i>32% neu &nbsp;<i style="background:#C0392B"></i>17% neg</div></div>
+            <p class="desc">Debate sobre escalação e desempenho: cobrança por Endrick, leitura das escolhas de Ancelotti, peso sobre Vini e Raphinha. Mais analítico e dividido que o resto.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">05</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Outros jogos e seleções do dia</h3><span class="pct">2.7%</span></div>
+            <div class="pbar"><span style="width:2.7%"></span></div><div class="sent"><div class="sentbar"><span style="width:65.0%;background:#3F8F5B"></span><span style="width:19.0%;background:#9A8C82"></span><span style="width:16.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>65% pos &nbsp;<i style="background:#9A8C82"></i>19% neu &nbsp;<i style="background:#C0392B"></i>16% neg</div></div>
+            <p class="desc">Demais partidas e seleções em foco na rodada (EUA, Paraguai, e os jogos de abertura dos grupos), além de torcedores de clubes acompanhando seus jogadores.</p>
+          </div>
+        </article>
+    </section>
+  <section class="card" id="lojas">
+      <div class="seclabel"><h2>Onde se assistiu — canais e plataformas</h2><span class="den">% dos posts orgânicos que citam o canal</span></div>
+      <p class="intro">No dia do jogo, a escolha de transmissão virou pauta. Globo lidera as menções e o saldo negativo; CazéTV é a mais polarizada; SBT colhe nostalgia com Galvão.</p>
+        <article class="rank">
+          <div class="rnum">01</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Globo / SporTV</h3><span class="pct">12.7%</span></div>
+            <div class="pbar"><span style="width:12.7%"></span></div><div class="sent"><div class="sentbar"><span style="width:20.0%;background:#3F8F5B"></span><span style="width:26.0%;background:#9A8C82"></span><span style="width:54.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>20% pos &nbsp;<i style="background:#9A8C82"></i>26% neu &nbsp;<i style="background:#C0392B"></i>54% neg</div></div>
+            <p class="desc">A mais citada e a de pior saldo no dia: críticas à &#x27;negatividade&#x27; da cobertura, ao episódio da repórter nos EUA e à estratégia de mandar parte dos jogos para o SporTV. A defesa fica por conta de quem lembra que a Globo &#x27;já fazia isso antes da CazéTV existir&#x27;.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">02</div>
+          <div class="rbody">
+            <div class="rhead"><h3>CazéTV</h3><span class="pct">9.5%</span></div>
+            <div class="pbar"><span style="width:9.5%"></span></div><div class="sent"><div class="sentbar"><span style="width:38.0%;background:#3F8F5B"></span><span style="width:18.0%;background:#9A8C82"></span><span style="width:44.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>38% pos &nbsp;<i style="background:#9A8C82"></i>18% neu &nbsp;<i style="background:#C0392B"></i>44% neg</div></div>
+            <p class="desc">Polarizada: elogiada por transmitir todos os jogos, pelo pré-jogo de horas e pelo clima imersivo; criticada pelo delay de ~15s a 1min em relação à TV aberta. &#x27;Vai assistir tua Cazé com delay&#x27; virou bordão dos dois lados.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">03</div>
+          <div class="rbody">
+            <div class="rhead"><h3>SBT (Galvão Bueno e Leifert)</h3><span class="pct">7.0%</span></div>
+            <div class="pbar"><span style="width:7.0%"></span></div><div class="sent"><div class="sentbar"><span style="width:31.3%;background:#3F8F5B"></span><span style="width:36.4%;background:#9A8C82"></span><span style="width:32.3%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>31% pos &nbsp;<i style="background:#9A8C82"></i>36% neu &nbsp;<i style="background:#C0392B"></i>32% neg</div></div>
+            <p class="desc">Estreia do #TorcidaSBT e retorno de Galvão geram nostalgia e elogio à transmissão sem delay; a ressalva é que o SBT só passa os jogos do Brasil, frustrando quem quer ver as outras seleções.</p>
+          </div>
+        </article>
+    </section>
+  <section class="card" id="marcas">
+      <div class="seclabel"><h2>Marcas e patrocínio</h2><span class="den">% dos posts orgânicos que citam a marca</span></div>
+      <p class="intro">Associação espontânea de marca segue modesta no orgânico do dia — muita menção a marca era promoção/venda e foi removida. O que aparece de forma genuína gira em torno do show de abertura, material esportivo e apostas.</p>
+        <article class="rank">
+          <div class="rnum">01</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Show de abertura (Anitta, LISA, Rema)</h3><span class="pct">2.0%</span></div>
+            <div class="pbar"><span style="width:2.0%"></span></div><div class="sent"><div class="sentbar"><span style="width:80.0%;background:#3F8F5B"></span><span style="width:15.0%;background:#9A8C82"></span><span style="width:5.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>80% pos &nbsp;<i style="background:#9A8C82"></i>15% neu &nbsp;<i style="background:#C0392B"></i>5% neg</div></div>
+            <p class="desc">O número &#x27;GOALS&#x27; nas cerimônias do México e Canadá repercutiu muito positivamente, com forte associação de orgulho (&#x27;histórico&#x27;) — um dos picos de menção de marca/artista do dia.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">02</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Material esportivo (Nike, Adidas, New Balance)</h3><span class="pct">1.0%</span></div>
+            <div class="pbar"><span style="width:1.0%"></span></div><div class="sent"><div class="sentbar"><span style="width:42.0%;background:#3F8F5B"></span><span style="width:26.0%;background:#9A8C82"></span><span style="width:32.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>42% pos &nbsp;<i style="background:#9A8C82"></i>26% neu &nbsp;<i style="background:#C0392B"></i>32% neg</div></div>
+            <p class="desc">Debate sobre uniformes e a tese irônica de que patrocínio influenciaria a escalação, além de coleções temáticas da Copa.</p>
+          </div>
+        </article>
+        <article class="rank">
+          <div class="rnum">03</div>
+          <div class="rbody">
+            <div class="rhead"><h3>Apostas / bets (Betano e afins)</h3><span class="pct">0.7%</span></div>
+            <div class="pbar"><span style="width:0.7%"></span></div><div class="sent"><div class="sentbar"><span style="width:55.0%;background:#3F8F5B"></span><span style="width:27.0%;background:#9A8C82"></span><span style="width:18.0%;background:#C0392B"></span></div><div class="sentleg"><i style="background:#3F8F5B"></i>55% pos &nbsp;<i style="background:#9A8C82"></i>27% neu &nbsp;<i style="background:#C0392B"></i>18% neg</div></div>
+            <p class="desc">Bets aparecem coladas à publicidade da transmissão digital — citadas como patrocínio onipresente e, por parte do público, como excesso de anúncios.</p>
+          </div>
+        </article>
+    </section>
+  <section class="card" id="riscos"><div class="seclabel"><h2>Riscos &amp; crises</h2></div>
+        <article class="risk" style="--rfg:#8A5A00;--rbg:#F7E9CC">
+          <div class="rtop"><span class="sev">Média</span><h3>Globo vira alvo no dia de maior audiência</h3></div>
+          <p class="desc">No dia do jogo, a Globo concentra o pior saldo de menções (54% negativo): acusações de &#x27;negatividade&#x27; na cobertura, o episódio da repórter nos EUA que viralizou e a crítica por dividir jogos com o SporTV. A exposição é alta justamente quando o público está todo ligado.</p>
+          <div class="plan"><strong>Plano de ação:</strong> Resposta ágil ao episódio da repórter; valorizar exclusivos e o alcance somado (Globo+SporTV+ge); evitar entrar na queda-de-braço de números com a CazéTV, que só amplifica a narrativa de declínio.</div>
+        </article>
+        <article class="risk" style="--rfg:#8A5A00;--rbg:#F7E9CC">
+          <div class="rtop"><span class="sev">Média</span><h3>Delay da CazéTV explorado em dia de jogo ao vivo</h3></div>
+          <p class="desc">Com o Brasil em campo, o atraso da CazéTV em relação à TV aberta ficou em evidência (spoiler de gol pela vizinhança), e virou bordão e munição de concorrentes. Mesmo com recorde de público, é a crítica mais repetida.</p>
+          <div class="plan"><strong>Plano de ação:</strong> Comunicar e reduzir latência nos jogos do Brasil; equilibrar a carga de anúncios de bets no intervalo, que soma à irritação.</div>
+        </article>
+        <article class="risk" style="--rfg:#3F5A2E;--rbg:#E4EEDC">
+          <div class="rtop"><span class="sev">Baixa</span><h3>Empate na estreia pode azedar o humor nos próximos dias</h3></div>
+          <p class="desc">O 1×1 com o Marrocos gerou frustração pontual e reacendeu a cobrança por mudanças (Endrick titular, leitura de Ancelotti). Ainda minoritário, mas é o tipo de insatisfação que cresce se o desempenho não melhorar no 2º jogo.</p>
+          <div class="plan"><strong>Plano de ação:</strong> Acompanhar a evolução do sentimento sobre a Seleção até a próxima partida; é gatilho de pico negativo se houver novo tropeço.</div>
+        </article></section>
+  <section class="card" id="recs"><div class="seclabel"><h2>Recomendações</h2></div><ol class="recs"><li><strong>Concentrar ação no bloco da noite.</strong> Quase um quarto das menções do dia (14,1 mil) saiu entre 18h e 21h, na janela do jogo. Para marcas e veículos, é a faixa de maior retorno para conteúdo, ativação e resposta em tempo real.</li><li><strong>Ancorar no afeto, não na briga de emissoras.</strong> Torcida, hexa e o show de abertura são os gatilhos mais positivos do dia (75–80% positivos). Comunicação colada nesse afeto rende muito melhor que entrar no terreno minado da disputa Globo × SBT × CazéTV.</li><li><strong>Instagram para clima, X para reputação.</strong> O Instagram traz o volume e o bom humor (reels, hashtags); o X traz o debate qualificado sobre transmissão e Seleção. Vale separar conteúdo e monitoramento de crise por rede.</li></ol></section>
+  <footer>Gerado a partir do monitoramento "Copa do Mundo 2026 - Brasil" no Buzzmonitor · amostra balanceada por data — adotada por inviabilidade de análise integral.</footer>
+</div></body></html>
